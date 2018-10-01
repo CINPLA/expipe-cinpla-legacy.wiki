@@ -36,11 +36,9 @@ Minimal parameter file
 .. code-block:: yaml
 
   import quantities as pq
-{
-  TEMPLATES = {
-      'implantation': {'mecl': 'implant_drive_mecl',
-                       'mecr': 'implant_drive_mecr',
-                       'ms': 'implant_fibre_ms'},
-      'injection': {'ms': 'injection_ms'}
-  }
-}
+
+  TEMPLATES:
+      implantation: 'mecl': 'implant_drive_mecl'
+                    'mecr': 'implant_drive_mecr'
+                    'ms': 'implant_fibre_ms'
+      injection: 'ms': 'injection_ms'
