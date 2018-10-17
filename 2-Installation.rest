@@ -63,6 +63,7 @@ Remove processing if you do not know what it is for.
 
   data_path: c:/users/uiousername/expipe_temp_storage
   username: My Real Name
+  database_version: 1
   processing:
     data_path: /home/user/expipe_temp_storage
     username: <processing server username>
