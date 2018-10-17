@@ -84,6 +84,14 @@ Here we have defined two servers, one for `nird` and one for a `processing`
 server e.g. your office computer; see [usage](address to usage).
 Note that you can add arbitrary names for servers.
 
-Following the instructions you should be be able to::
+Now you have to create an expipe environment::
 
-  expipe --help
+  expipe env create project-name c:/users/uiousername/.config/expipe/project-name-config.yaml
+
+You will get a warning saying you have no environments, but this is because it checks if an environment exists before it creates a new one.
+
+Now you should be able to try::
+
+  expipe
+
+This should give you the help text.
