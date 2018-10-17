@@ -56,13 +56,13 @@ In ``c:\apps\expipe-dev\expipe-plugin-cinpla\utils`` you will find example confi
 Start by copying all files to ``c:/users/uiousername/.config/expipe``.
 
 Start Atom.
-Open file ``config.yaml`` and edit according to your user information.
+Open file ``c:/users/uiousername/.config/expipe/project-name-config.yaml`` and edit according to your user information.
 Remove processing if you do not know what it is for.
 
 .. code-block:: yaml
 
   data_path: c:/users/uiousername/expipe_temp_storage
-
+  username: My Real Name
   processing:
     data_path: /home/user/expipe_temp_storage
     username: <processing server username>
@@ -76,9 +76,9 @@ Remove processing if you do not know what it is for.
     password: yourpassword
     config:
       apiKey: AIzaSyAjGqZwiCKS2333m820e9UdZ7jbnkfEpjw
-      authDomain: expipe-26506.firebaseapp.com
-      databaseURL: https://expipe-26506.firebaseio.com
-      storageBucket: expipe-26506.appspot.com
+      authDomain: project-name.firebaseapp.com
+      databaseURL: https://project-name.firebaseio.com
+      storageBucket: project-name.appspot.com
 
 Here we have defined two servers, one for `nird` and one for a `processing`
 server e.g. your office computer; see [usage](address to usage).
